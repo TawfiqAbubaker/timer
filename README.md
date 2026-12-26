@@ -1,4 +1,5 @@
 # Timer
+<img width="387" height="214" alt="SCR-20261226-hthd" src="https://github.com/user-attachments/assets/aa3f6e6d-ab9e-492c-acf3-6d7818b1064c" />
 
 A tiny Liquid Glass timer for macOS. Open it, type a time, hit Return. It chimes when it's done.
 
